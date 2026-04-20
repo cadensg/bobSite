@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Everything About Bob</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      background: #fff;
+      color: #111;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 2rem;
+    }
+    .avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #E6F1FB;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 500;
+      color: #0C447C;
+      flex-shrink: 0;
+    }
+    h1 { margin: 0; font-size: 22px; }
+    .subtitle { margin: 4px 0 0; font-size: 14px; color: #666; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin-bottom: 2rem;
+    }
+    .stat {
+      background: #f5f5f5;
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .stat-label { margin: 0 0 4px; font-size: 12px; color: #666; }
+    .stat-value { margin: 0; font-size: 22px; font-weight: 500; }
+    .card {
+      border: 1px solid #e0e0e0;
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .card-title {
+      margin: 0 0 1rem;
+      font-size: 12px;
+      font-weight: 500;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    tr { border-bottom: 1px solid #eee; }
+    tr:last-child { border-bottom: none; }
+    td { padding: 10px 0; }
+    td:first-child { color: #666; width: 45%; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      border-radius: 8px;
+      padding: 4px 12px;
+      font-size: 13px;
+    }
+    ul { margin: 0; padding-left: 1.2rem; font-size: 14px; line-height: 2; }
+    .quote {
+      font-size: 14px;
+      border-left: 3px solid #ccc;
+      padding-left: 12px;
+      margin: 0 0 10px;
+    }
+    .footer {
+      margin-top: 1.5rem;
+      font-size: 12px;
+      color: #aaa;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="avatar">B</div>
+    <div>
+      <h1>Bob</h1>
+      <p class="subtitle">Just... Bob. That's it.</p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><p class="stat-label">Age</p><p class="stat-value">42</p></div>
+    <div class="stat"><p class="stat-label">Height</p><p class="stat-value">5'11"</p></div>
+    <div class="stat"><p class="stat-label">Enemies</p><p class="stat-value">1</p></div>
+    <div class="stat"><p class="stat-label">Cats</p><p class="stat-value">2</p></div>
+  </div>
+
+  <div class="card">
+    <p class="card-title">Personal details</p>
+    <table>
+      <tr><td>Full name</td><td>Robert "Bob" Bobson</td></tr>
+      <tr><td>Occupation</td><td>Guy at work</td></tr>
+      <tr><td>Location</td><td>Somewhere, OH</td></tr>
+      <tr><td>Car</td><td>2009 Toyota Camry (beige)</td></tr>
+      <tr><td>Relationship status</td><td>It's complicated</td></tr>
+      <tr><td>Spirit animal</td><td>A golden retriever at a desk</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <p class="card-title">Hobbies & interests</p>
+    <div class="tags">
+      <span class="tag" style="background:#E6F1FB;color:#0C447C;">Fantasy football (losing)</span>
+      <span class="tag" style="background:#EAF3DE;color:#27500A;">Grilling</span>
+      <span class="tag" style="background:#FAEEDA;color:#633806;">Watching golf</span>
+      <span class="tag" style="background:#EEEDFE;color:#3C3489;">Thinking about the gym</span>
+      <span class="tag" style="background:#E1F5EE;color:#085041;">Home improvement (90% planning)</span>
+      <span class="tag" style="background:#FCEBEB;color:#791F1F;">Telling the same 3 stories</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="card-title">Known facts</p>
+    <ul>
+      <li>Has strong opinions about the correct way to load a dishwasher</li>
+      <li>Claims to be "pretty good" at everything, great at nothing</li>
+      <li>Owns three identical blue polo shirts</li>
+      <li>Has never finished a true crime podcast</li>
+      <li>Refers to all sodas as "pop"</li>
+      <li>His one enemy is Dave from accounting</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <p class="card-title">Famous quotes</p>
+    <p class="quote">"Yeah no, I totally knew that."</p>
+    <p class="quote">"We should hang out sometime." (never follows up)</p>
+    <p class="quote" style="margin-bottom:0;">"I'm not mad, I'm just disappointed."</p>
+  </div>
+
+  <p class="footer">Bob profile v1.0 — last updated: just now — accuracy: debatable</p>
+
+</body>
+</html>
